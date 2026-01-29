@@ -12,3 +12,4 @@ available_functions = types.Tool(
         schema_get_file_content
     ]
 )
+
