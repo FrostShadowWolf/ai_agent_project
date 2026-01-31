@@ -9,6 +9,7 @@ class Calculator:
             "/": lambda a, b: a / b,
         }
         self.precedence = {
+            # Corrected precedence: * and / should have higher precedence than + and -
             "+": 1,
             "-": 1,
             "*": 2,
